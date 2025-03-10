@@ -1,0 +1,1405 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    align-items: center;
+    display: flex;
+    gap: 35px;
+    padding-left: 320px;
+    font-family: "Open Sans", serif;
+    position: fixed;
+}
+nav i{
+    font-size: 20px;
+}
+nav button{
+    border: none;
+    outline: none;
+    background-color: white;
+    font-size: 12px;
+}
+.store{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.store1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 460px;
+    top: 60px;
+    bottom: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.store2{
+    display: flex;
+}
+#shop{
+    margin-right: 270px;
+    color: dimgray;
+}
+#Q-links{
+    margin-right: 150px;
+    color: dimgray;
+}
+#SP-store{
+    color: dimgray;
+}
+.store:hover .store1{
+    display: block;
+}
+#store2{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#store22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#store222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.mac{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.mac1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 590px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.mac2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.mac:hover .mac1{
+    display: block;
+}
+#mac2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#mac22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#mac222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#explore{
+    margin-right: 240px;
+    color: dimgray;
+}
+#S-mac{
+    margin-right: 170px;
+    color: dimgray;
+}
+#MF-mac{
+    color: dimgray;
+}
+.ipad{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.ipad1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 540px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.ipad2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.ipad:hover .ipad1{
+    display: block;
+}
+#ipad2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#ipad22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#ipad222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-ipad{
+    margin-right: 240px;
+    color: dimgray;
+}
+#S-ipad{
+    margin-right: 160px;
+    color: dimgray;
+}
+#MF-ipad{
+    color: dimgray;
+}
+.iphone{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.iphone1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 490px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.iphone2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.iphone:hover .iphone1{
+    display: block;
+}
+#iphone2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#iphone22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#iphone222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-iphone{
+    margin-right: 240px;
+    color: dimgray;
+}
+#S-iphone{
+    margin-right: 200px;
+    color: dimgray;
+}
+#MF-iphone{
+    color: dimgray;
+}
+.watch{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.watch1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 490px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.watch2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.watch:hover .watch1{
+    display: block;
+}
+#watch2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#watch22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#watch222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-watch{
+    margin-right: 330px;
+    color: dimgray;
+}
+#S-watch{
+    margin-right: 240px;
+    color: dimgray;
+}
+#MF-watch{
+    color: dimgray;
+}
+.vision{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.vision1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 460px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.vision2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.vision:hover .vision1{
+    display: block;
+}
+#vision2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#vision22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#vision222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-vision{
+    margin-right: 310px;
+    color: dimgray;
+}
+#S-vision{
+    margin-right: 280px;
+    color: dimgray;
+}
+#MF-vision{
+    color: dimgray;
+}
+.airpod{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.airpod1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 460px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.airpod2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.airpod:hover .airpod1{
+    display: block;
+}
+#airpod2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#airpod22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#airpod222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-airpod{
+    margin-right: 230px;
+    color: dimgray;
+}
+#S-airpod{
+    margin-right: 200px;
+    color: dimgray;
+}
+#MF-airpod{
+    color: dimgray;
+}
+.tvhome{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.tvhome1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 490px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.tvhome2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.tvhome:hover .tvhome1{
+    display: block;
+}
+#tvhome2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#tvhome22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#tvhome222{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-tvhome{
+    margin-right: 210px;
+    color: dimgray;
+}
+#S-tvhome{
+    margin-right: 190px;
+    color: dimgray;
+}
+#MF-tvhome{
+    color: dimgray;
+}
+.enter{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.enter1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 620px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.enter2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.enter:hover .enter1{
+    display: block;
+}
+#enter2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#enter22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-enter{
+    margin-right: 260px;
+    color: dimgray;
+}
+#S-enter{
+    margin-right: 200px;
+    color: dimgray;
+}
+.access{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.access1{
+    display: none;
+    position: absolute;
+    width: 1200px;
+    height: 500px;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* background-color: brown; */
+    align-content: baseline;
+    background-color: black;
+    color: white;
+}
+.access2{
+    display: flex;
+    /* padding-right: 100px; */
+}
+.access:hover .access1{
+    display: block;
+}
+#access2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#access22{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#exp-access{
+    margin-right: 260px;
+    color: dimgray;
+}
+#S-access{
+    margin-right: 100px;
+    color: dimgray;
+}
+.Everything{
+    /* background-color: burlywood; */
+    width: 100%;
+    height: 4600px;
+    font-family: "Open Sans", serif;
+}
+.iphone16-pro{
+    width: 100%;
+    height: 700px;
+    background-color: rgb(27,12,9);
+    border-bottom: solid 12px white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.i16-type{
+    width: 500px;
+    height: 260px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
+#i16-bold{
+    font-size: 50px;
+}
+#i16-bold2{
+    font-size: 26px;
+}
+#learn-more{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 290px;
+    padding-top: 10px;
+}
+#Learn{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+}
+#Buy{
+    width: 80px;
+    height: 45px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    background-color: rgb(27,12,9);
+}
+#learn-more:hover #Buy{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+.i16-pic{
+    width: 950px;
+    height: 440px;
+    background-image: url(iphone-16-pro.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+}
+.iphone16{
+    width: 100%;
+    height: 700px;
+    background-color: rgb(31,39,109);
+    border-bottom: solid 12px white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.i166-type{
+    width: 500px;
+    height: 260px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
+#i166-bold{
+    font-size: 50px;
+}
+#i166-bold2{
+    font-size: 26px;
+}
+#learn2-more{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 290px;
+    padding-top: 10px;
+}
+#Learn2{
+    width: 120px;
+    height: 43px;
+    background-color: white;
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+    color: black;
+}
+#Buy2{
+    width: 80px;
+    height: 45px;
+    border: solid 1px white;
+    border-radius: 30px;
+    color: white;
+    background-color: rgb(31,39,109);
+}
+#learn2-more:hover #Buy2{
+    background-color: white;
+    color: black;
+}
+.i166-pic{
+    width: 950px;
+    height: 440px;
+    background-image: url(iphone-16.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+}
+.W-series10{
+    width: 100%;
+    height: 700px;
+    background-color: rgb(245,245,247);
+    border-bottom: solid 12px white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sr10-type{
+    width: 500px;
+    height: 260px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+}
+#sr10-bold{
+    font-size: 50px;
+    color: black;
+}
+#sr10-bold2{
+    font-size: 26px;
+    color: black;
+}
+#sr10-bold3{
+    color: black;
+    font-size: 20px;
+}
+#learn3-more{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 290px;
+    padding-top: 10px;
+}
+#Learn3{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+}
+#Buy3{
+    width: 80px;
+    height: 45px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    background-color: rgb(245,245,247);
+}
+#learn3-more:hover #Buy3{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+.sr10-pic{
+    width: 950px;
+    height: 440px;
+    background-image: url(Apple-Watch-Series-10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+}
+.bowl1{
+    width: 100%;
+    height: 1687px;
+    background-color: white;
+    display: flex;
+    /* display: inline; */
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.box1{
+    width: 810px;
+    height: 550px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box1-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+}
+#box1-1{
+    font-size: 40px;
+}
+#box1-2{
+    font-size: 20px;
+}
+#box1-3{
+    font-size: 20px;
+}
+#box1-4{
+    width: 80px;
+    height: 43px;
+    background-color: white;
+    text-align: center;
+    border-radius: 30px;
+    color: black;
+    padding-top: 10px;
+}
+#box1-pic{
+    width: 500px;
+    height: 300px;
+    background-image: url(Apple-Watch-Black-Unity.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-left: 200px;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0.155);
+    border-bottom: solid 5px black;
+}
+.box2{
+    width: 810px;
+    height: 550px;
+    background-color: RGB(245 245 247);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box2-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: black;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+}
+#box2-1{
+    font-size: 40px;
+}
+#box2-2{
+    font-size: 20px;
+}
+#box2-lm{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 180px;
+    padding-top: 10px;
+}
+#box2-3{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+    color: white;
+}
+#box2-4{
+    width: 80px;
+    height: 43px;
+    background-color: white;
+    text-align: center;
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    padding-top: 2px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+}
+#box2-lm:hover #box2-4{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+#box2-pic{
+    width: 500px;
+    height: 350px;
+    background-image: url(apple-macbook-air-m3.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 30px;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+}
+.box3{
+    width: 810px;
+    height: 550px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box3-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: black;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
+#box3-1{
+    font-size: 40px;
+    color: white;
+}
+#box3-2{
+    font-size: 20px;
+    color: white;
+}
+#box3-lm{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 180px;
+    padding-top: 10px;
+}
+#box3-3{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+    color: white;
+}
+#box3-4{
+    width: 80px;
+    height: 43px;
+    background-color: black;
+    text-align: center;
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    padding-top: 2px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+}
+#box3-5{
+    color: rgb(243,68,91);
+}
+#box3-lm:hover #box3-4{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+#box3-pic{
+    width: 500px;
+    height: 250px;
+    background-image: url(ipad-pro.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 30px;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+}
+.box4{
+    width: 810px;
+    height: 550px;
+    background-image: url(airpod-pro2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box4-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: black;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 350px;
+}
+#box4-1{
+    font-size: 40px;
+    color: white;
+}
+#box4-2{
+    font-size: 20px;
+    color: white;
+}
+#box4-lm{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 180px;
+    padding-top: 10px;
+}
+#box4-3{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+    color: white;
+}
+#box4-4{
+    width: 80px;
+    height: 43px;
+    background-color: black;
+    text-align: center;
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    padding-top: 2px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+}
+#box4-lm:hover #box4-4{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+.box5{
+    width: 810px;
+    height: 550px;
+    background-color: rgb(245,245,247);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box5-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+}
+#box5-1{
+    font-size: 40px;
+    color: black;
+}
+#box5-2{
+    font-size: 20px;
+    color: black;
+}
+#box5-3{
+    font-size: 20px;
+    color: black;
+}
+#box5-4{
+    width: 170px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    color: white;
+    padding-top: 10px;
+}
+#box5-pic{
+    width: 100%;
+    height: 300px;
+    background-image: url(apple-trade-in-2024.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+}
+.box6{
+    width: 810px;
+    height: 550px;
+    background-color: rgb(245,245,247);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#box6-type{
+    width: 400px;
+    height: 250px;
+    /* background-color: rgba(0, 0, 0, 0.387); */
+    color: black;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+}
+#box6-1{
+    font-size: 40px;
+    color: black;
+}
+#box6-2{
+    font-size: 20px;
+    color: black;
+}
+#box6-lm{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-left: 180px;
+    padding-top: 10px;
+}
+#box6-3{
+    width: 120px;
+    height: 43px;
+    background-color: rgba(0, 106, 255, 0.993);
+    text-align: center;
+    border-radius: 30px;
+    padding-top: 10px;
+    color: white;
+}
+#box6-4{
+    width: 100px;
+    height: 43px;
+    background-color: white;
+    text-align: center;
+    border-radius: 30px;
+    color: rgba(0, 106, 255, 0.993);
+    padding-top: 2px;
+    border: solid 1px rgba(0, 106, 255, 0.993);
+}
+#box6-lm:hover #box6-4{
+    background-color: rgba(0, 106, 255, 0.993);
+    color: white;
+}
+#box6-pic{
+    width: 500px;
+    height: 300px;
+    background-image: url(apple-card.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-left: 80px;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0);
+}
+.bowl2{
+    width: 100%;
+    overflow: hidden;
+    height: auto;
+    margin-bottom: 30px;
+}
+.bowl-inside div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bowl-inside{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    animation: movie 20s infinite;
+    
+}
+@keyframes movie {
+    0%,
+    16% {
+        transform: translateX(0%);
+    }
+    17%,
+    33% {
+        transform: translateX(-40%);
+    }
+    34%,
+    50% {
+        transform: translateX(-80%);
+    }
+    51%,
+    67% {
+        transform: translateX(-120%);
+    }
+    68%,
+    84% {
+        transform: translateX(-160%);
+    }
+    85%,
+    101% {
+        transform: translateX(-200%);
+    }
+    102% {
+        transform: translateX(0%);
+
+    }
+}
+.bowl2::-webkit-scrollbar{
+    display: none;
+}
+.movie1{
+    width: 890px;
+    height: 465px;
+}
+.movie2{
+    width: 890px;
+}
+.movie3{
+    width: 890px;
+}
+.movie4{
+    width: 890px;
+}
+.movie5{
+    width: 890px;
+    height: 465px;
+}
+.movie6{
+    width: 890px;
+}
+.bowl3{
+    width: 100%;
+    overflow: hidden;
+    height: auto;
+}
+.bowl3-inside div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bowl3-inside{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    animation: arcade 20s infinite;
+}
+@keyframes arcade {
+    0% {
+        transform: translateX(0);
+    }
+    30% {
+        transform: translateX(-30%);
+    }
+    60% {
+        transform: translateX(-60%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.bowl3::-webkit-scrollbar{
+    display: none;
+}
+.arcade1{
+    width: 500px;
+    height: 280px;
+}
+.arcade2{
+    width: 500px;
+    height: 280px;
+}
+.arcade3{
+    width: 500px;
+    height: 280px;
+}
+.arcade4{
+    width: 500px;
+    height: 280px;
+}
+footer{
+    width: 100%;
+    height: 1180px;
+    background-color: RGB(245 245 247);
+    align-items: center;
+    padding-left: 320px;
+    padding-right: 200px;
+    font-family: "Open Sans", serif;
+}
+.foot1{
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    color: gray;
+    font-size: 12px;
+    width: 1050px;
+    gap: 15px;
+}
+.foot2{
+    width: 1050px;
+    height: 570px;
+    /* background-color: brown; */
+    border-top: solid 1px gray;
+    border-bottom: solid 1px gray;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+footer div h5{
+    font-size: small;
+}
+#foot2-1{
+    display: flex;
+    gap: 90px;
+    margin-top: 20px;
+}
+#foot21{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21 a{
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 11px;
+    text-decoration: none;
+}
+#foot21 a:hover{
+    text-decoration: underline;
+}
+#foot21-2{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-3{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-3 a{
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 11px;
+    text-decoration: none;
+}
+#foot21-3 a:hover{
+    text-decoration: underline;
+}
+#foot21-4{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-5{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-5 a{
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 11px;
+    text-decoration: none;
+}
+#foot21-5 a:hover{
+    text-decoration: underline;
+}
+#foot21-6{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-6 a{
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 11px;
+    text-decoration: none;
+}
+#foot21-6 a:hover{
+    text-decoration: underline;
+}
+#foot21-7{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-8{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-9{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-10{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-10 a{
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 11px;
+    text-decoration: none;
+}
+#foot21-10 a:hover{
+    text-decoration: underline;
+}
+#foot21-11{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+}
+#foot21-p{
+    padding-top: 50px;
+    font-size: 11px;
+    color: gray;
+}
+.foot3{
+    display: flex;
+    gap: 40px;
+    font-size: 12px;
+    color: gray;
+    margin-top: 20px;
+}
+#foot3{
+    display: flex;
+    gap: 5px;
+}
+#foot3-6{
+    padding-left: 240px;
+}
+#foot3-1:hover{
+    text-decoration: underline;
+}
+#foot3-2:hover{
+    text-decoration: underline;
+}
+#foot3-3:hover{
+    text-decoration: underline;
+}
+#foot3-4:hover{
+    text-decoration: underline;
+}
+#foot3-5:hover{
+    text-decoration: underline;
+}
+#foot3-6:hover{
+    text-decoration: underline;
+}

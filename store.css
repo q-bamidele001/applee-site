@@ -569,7 +569,7 @@ nav button{
 #cont21-1{
     width: 40px;
     height: 40px;
-    background-image: url(sade.webp);
+    background-image: url(images/sade.webp);
     border-radius: 50px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -595,7 +595,7 @@ nav button{
 #cont22-1{
     width: 40px;
     height: 40px;
-    background-image: url(apppl.png);
+    background-image: url(images/apppl.png);
     background-repeat: no-repeat;
     background-size: cover;
     border-radius: 50px 80px 0 80px;
@@ -930,7 +930,7 @@ nav button{
 
 .footer{
     width: 100%;
-    height: 4100px;
+    height: 4110px;
     background-color: RGB(245 245 247);
     align-items: center;
     padding-left: 320px;
@@ -1092,7 +1092,7 @@ footer div h5{
     gap: 40px;
     font-size: 12px;
     color: gray;
-    margin-top: 20px;
+    padding: 30px 0;
 }
 #foot3{
     display: flex;

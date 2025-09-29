@@ -588,7 +588,7 @@ nav button{
 .i16-pic{
     width: 950px;
     height: 440px;
-    background-image: url(iphone-16-pro.png);
+    background-image: url(images/iphone-16-pro.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-blend-mode: darken;
@@ -651,7 +651,7 @@ nav button{
 .i166-pic{
     width: 950px;
     height: 440px;
-    background-image: url(iphone-16.png);
+    background-image: url(images/iphone-16.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-blend-mode: darken;
@@ -719,7 +719,7 @@ nav button{
 .sr10-pic{
     width: 950px;
     height: 440px;
-    background-image: url(Apple-Watch-Series-10.jpg);
+    background-image: url(images/Apple-Watch-Series-10.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-blend-mode: darken;
@@ -774,7 +774,7 @@ nav button{
 #box1-pic{
     width: 500px;
     height: 300px;
-    background-image: url(Apple-Watch-Black-Unity.jpg);
+    background-image: url(images/Apple-Watch-Black-Unity.jpg);
     background-repeat: no-repeat;
     background-size: contain;
     margin-left: 200px;
@@ -839,7 +839,7 @@ nav button{
 #box2-pic{
     width: 500px;
     height: 350px;
-    background-image: url(apple-macbook-air-m3.webp);
+    background-image: url(images/apple-macbook-air-m3.webp);
     background-repeat: no-repeat;
     background-size: cover;
     margin-left: 30px;
@@ -908,7 +908,7 @@ nav button{
 #box3-pic{
     width: 500px;
     height: 250px;
-    background-image: url(ipad-pro.jpg);
+    background-image: url(images/ipad-pro.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     margin-left: 30px;
@@ -918,7 +918,7 @@ nav button{
 .box4{
     width: 810px;
     height: 550px;
-    background-image: url(airpod-pro2.jpg);
+    background-image: url(images/airpod-pro2.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-blend-mode: darken;
@@ -1017,7 +1017,7 @@ nav button{
 #box5-pic{
     width: 100%;
     height: 300px;
-    background-image: url(apple-trade-in-2024.jpg);
+    background-image: url(images/apple-trade-in-2024.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-blend-mode: darken;
@@ -1082,7 +1082,7 @@ nav button{
 #box6-pic{
     width: 500px;
     height: 300px;
-    background-image: url(apple-card.jpg);
+    background-image: url(images/apple-card.jpg);
     background-repeat: no-repeat;
     background-size: contain;
     margin-left: 80px;
@@ -1403,3 +1403,18 @@ footer div h5{
 #foot3-6:hover{
     text-decoration: underline;
 }
+
+
+/* @media (max-width: 1119px)  {
+    nav{
+        width: 100%;
+        height: 50px;
+        background-color: white;
+        align-items: center;
+        display: flex;
+        gap: 35px;
+        padding-left: 320px;
+        font-family: "Open Sans", serif;
+        position: fixed;
+    }
+} */
